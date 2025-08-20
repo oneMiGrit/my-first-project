@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이성구의 자기소개</title> <!-- 1. 여기에 본인 이름 넣기 -->
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- 2. 여기에 style.css 파일 연결하기 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 네비게이션 바 -->
+    <nav class="navbar navbar-expand-lg navbar-dark back-ground">
+        <div class="container">
+            <!-- 3. 여기에 본인 이름이나 닉네임 넣기 -->
+            <a class="navbar-brand text-color" href="#">뮤풋</a>
+
+            <div class="navbar-nav ms-auto">
+                <!-- 4. 메뉴 3개 추가하기 (예: About, Skills, Contact) -->
+                <a class="nav-link text-color" href="#about">about</a>
+                <a class="nav-link text-color" href="#skills">skills</a>
+                <a class="nav-link text-color" href="#contact">contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 메인 소개 섹션 -->
+    <section class="hero-section text-center py-5">
+        <div class="container">
+            <!-- 5. 프로필 이미지 src에 본인 사진 URL 넣기 -->
+            <img src="images/one.jpeg" alt="프로필 사진" class="profile-img rounded-circle mb-4">
+
+            <!-- 6. 본인 이름과 한 줄 소개 넣기 -->
+            <h1 class="display-4">안녕하세요! 이성구입니다</h1>
+            <p class="lead">개발자&일본음악작사가 지망생입니다</p>
+            <div class="alert alert-info" role="alert">
+                <strong>2025년 목표: 오즈코딩스쿨의 교과 과정을 전부 스스로 할 수 있게 되기</strong>
+            </div>
+
+            <!-- 7. Bootstrap 버튼 색상 클래스 선택 (btn-primary, btn-success, btn-info 중 선택) -->
+            <a href="#about" class="btn btn-primary">더 알아보기</a>
+        </div>
+    </section>
+
+    <!-- About 섹션 -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">About Me</h2>
+            <div class="row">
+                <div class="col-md-6 mx-auto">
+                    <!-- 8. 자기소개 3-4줄 작성 -->
+                    <p>일본 IT 개발을 꿈꾸며 이 분야에 발을 들이게 되었고,</p>
+                    <p>정보처리기사 실패 후 이 과정에 들어오게 되었습니다</p>
+                    <p>잘 부탁드립니다</p>
+                </div>
+            </div>
+            <div class="interests mb-4">
+                <span class="badge bg-primary m-1">일본음악</span>
+                <span class="badge bg-success m-1">CSS</span>
+                <span class="badge bg-info m-1">AI</span>
+                <span class="badge bg-warning m-1">갤럭시탭</span>
+            </div>
+            <div class="card">
+                <img src="images/na.jpeg" class="card-img-top text-center gasu-img" alt="좋아하는 일본 가수">
+                <div class="card-body">
+                    <h5 class="card-title text-center">나스오</h5>
+                    <p class="card-text text-center">유튜버</p>
+                    <a href="#" class="btn btn-primary d-flex justify-content-center">자세히 보기</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills 섹션 -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 foot">My Skills</h2>
+            <div class="row">
+                <!-- 9. 본인의 스킬 3개 작성 -->
+                <div class="col-md-4 text-center mb-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">일본어</h5>
+                            <p class="card-text">JLPT N1</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 10. 나머지 2개 카드도 위와 같이 완성하기 -->
+                <div class="col-md-4 text-center mb-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">오즈코딩스쿨 HTML 과정</h5>
+                            <div class="skill-item mb-2">
+                                <label>HTML</label>
+                                <div class="progress">
+                                    <div class="progress-bar bg-success" role="progressbar" style="width: 100%">
+                                        100%
+                                    </div>
+                                </div>
+                                <p class="card-text">공부완료</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 text-center mb-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">오즈코딩스쿨 CSS</h5>
+                            <div class="skill-item mb-2">
+                                <label>CSS</label>
+                                <div class="progress">
+                                    <div class="progress-bar bg-success" role="progressbar" style="width: 20%">
+                                        20%
+                                    </div>
+                                </div>
+                                <p class="card-text">공부중</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Contact 섹션 -->
+    <section id="contact" class="py-2 foot text-white">
+        <div class="list-group">
+            <div class="list-group-item text-center">
+                <h6 class="mb-1">JSL 인재개발원 일본 취업과정 수료</h6>
+                <p class="mb-1">오즈코딩스쿨 2025년 8월 7일 입학</p>
+                <small>들었던 교육과정 정리</small>
+            </div>
+        </div>
+        <div class="container text-center mt-4">
+            <h2 class="mb-4">Contact Me</h2>
+            <!-- 11. 연락처 정보 추가 -->
+            <p>Email: fsdsds2024@gmail.com</p>
+            <p>Phone: 010-1234-5678</p>
+        </div>
+    </section>
+</body>
+
+</html>

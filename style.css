@@ -1,0 +1,207 @@
+/* style.css */
+
+/* 1. body 배경색 설정 (#f8f9fa 또는 원하는 색상) */
+body {
+    background-color: #e87844;
+    font-family: 'Pretendard', sans-serif;
+}
+
+/* 2. hero-section 배경 그라데이션 설정 */
+.hero-section {
+    background: linear-gradient(135deg, #f42323 0%, #ffeeaa 100%);
+    /* 힌트: #667eea, #764ba2 같은 색상 조합 사용 */
+    color: white;
+    min-height: 500px;
+}
+
+/* 3. 프로필 이미지 크기 설정 (150px ~ 200px 추천) */
+.profile-img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border: 5px solid #f42323;  /* 4. 테두리 색상 설정 */
+}
+
+/* 5. 카드 호버 효과 추가 */
+.card {
+    transition: transform 0.3s;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);  /* 6. -5px 정도 추천 */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);  /* 7. 0.2 정도 추천 */
+}
+
+/* 8. 섹션 제목 스타일 */
+h2 {
+    color: #f32142;  /* 원하는 색상 */
+    font-weight: 600;  /* 600 또는 700 추천 */
+    position: relative;
+    display: inline-block;
+}
+
+/* 9. 제목 아래 장식선 추가 */
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;  /* 50px 추천 */
+    height: 3px;  /* 3px 추천 */
+    background-color: #f42320;  /* 원하는 색상 */
+}
+
+/* 10. 버튼 커스텀 스타일 */
+.btn {
+    padding: 12px 30px;  /* 12px 30px 추천 */
+    font-size: 16px;  /* 16px 추천 */
+    border-radius: 25px;  /* 25px 추천 */
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);  /* 1.05 추천 */
+}
+
+/* 태블릿 반응형 (768px ~ 991px) */
+@media (max-width: 991px) {
+    /* 1. 카드 레이아웃 조정 */
+    .col-md-4 {
+        margin-bottom: 20px;  /* 20px 추천 */
+    }
+
+    /* 2. 패딩 조정 */
+    section {
+        padding: 40px 0;  /* 40px 추천 */
+    }
+    
+}
+
+/* 모바일 반응형 (768px 이하) */
+@media (max-width: 768px) {
+    /* 3. 모바일에서 프로필 이미지 크기 조정 */
+    .profile-img {
+        width: 120px;  /* 120px 추천 */
+        height: 120px;
+    }
+
+    /* 4. 모바일에서 제목 크기 조정 */
+    .display-4 {
+        font-size: 2rem;  /* 2rem 추천 */
+    }
+
+    /* 5. hero 섹션 높이 조정 */
+    .hero-section {
+        min-height: 400px;  /* 400px 추천 */
+        padding: 30px 0;  /* 30px 추천 */
+    }
+
+    /* 6. 네비게이션 간격 조정 */
+    .navbar-nav {
+        text-align: center;
+    }
+    /* 직접 적용 css*/
+     .gasu-img {
+        width: 100%;
+        height: 30%;
+    }
+   
+}
+
+/* 1. 타이핑 커서 효과 */
+.typing-cursor::after {
+    content: '|';
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+/* 2. 그라데이션 배경 애니메이션 */
+.animated-gradient {
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradient-shift 15s ease infinite;
+}
+
+@keyframes gradient-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 3. 카드 3D 플립 효과 */
+.flip-card {
+    perspective: 1000px;
+    height: 300px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+/* 4. 텍스트 글로우 효과 */
+.glow-text {
+    text-shadow: 0 0 10px #fff,
+                 0 0 20px #fff,
+                 0 0 30px #23a6d5,  /* 원하는 색상 */
+                 0 0 40px #234ffa;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+/* 5. 파동 효과 버튼 */
+.wave-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.wave-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.wave-btn:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* 직접 적용 css */
+.card-text {
+    margin-top: 10px;
+}
+
+.back-ground {
+    background-color: #cfd32c;
+}
+
+.foot {
+    background-color: #344f;
+}
+
+.text-color {
+    color: darkmagenta;
+    font-weight: bold;
+}
